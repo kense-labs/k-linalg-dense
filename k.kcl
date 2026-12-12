@@ -1,0 +1,10 @@
+package {
+    name = "linalg_dense"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "linalg_dense.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
