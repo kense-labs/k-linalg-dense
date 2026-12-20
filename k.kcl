@@ -1,6 +1,6 @@
 package {
     name = "linalg_dense"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1601 K 稠密矩阵运算 (科学计算与智能 / 线性代数)"
